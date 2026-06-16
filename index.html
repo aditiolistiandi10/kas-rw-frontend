@@ -39,7 +39,7 @@
     <tbody id="tabel-transaksi"></tbody> 
   </table> 
   <script> 
-    const API = "http://<PUBLIC_IP_EC2_BACKEND>:8000"; 
+    const API = "http://192.168.56.12:8000";
     function formatRupiah(n){ return "Rp " + Number(n).toLocaleString("id-ID"); }
      async function loadTransaksi() { 
       const res = await fetch(API + "/transaksi"); 
